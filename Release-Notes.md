@@ -1,6 +1,6 @@
 /* Local Exchange version 1.01 release notes */
 
-/* 02-02-2010 - changes by Chris Macdonald <chris@cdmweb.co.uk> and Rob Follett <robfol@gmail.com> */
+/* 02-02-2010 - changes by Chris Macdonald and Rob Follett  */
 
 
 *****************************************************
@@ -25,7 +25,7 @@
 
 /* Local Exchange UK version 1.0 release notes */
 
-/* 22-06-2009 - changes by Chris Macdonald <chris@cdmweb.co.uk> and Rob Follett <robfol@gmail.com> */
+/* 22-06-2009 - changes by Chris Macdonald and Rob Follett  */
 
 (Original release notes for 0.4.0 included beneath all this)
 
@@ -175,7 +175,7 @@
 *****************************************************
 /* Local Exchange version 0.4.0 release notes */
 
-/* 13-01-2009 - changes by Chris Macdonald <chris@cdmweb.co.uk>, Rob Follett <robfol@gmail.com> */
+/* 13-01-2009 - changes by Chris Macdonald, Rob Follett  */
 
 (Original release notes for 0.3.2 included beneath all this)
 
@@ -372,9 +372,7 @@ Members can now opt to receive automatic email updates containing new offered an
 
 The ability to send an email to all member accounts has been added to the administration menu.
 
-There is a new optional feature to automatically expire listings for inactive members. This is an attempt to deal with the age-old local currency problem of new members joining and then not keeping their listings up to date or using the system in any way.  It is designed so that if a member doesn't record a trade OR update a listing in a given period of time (default is six months), their listings will be set to expire and they will receive an email to that effect (as will the admin).  This feature can be turned on (and default settings configured) in inc.config.php.
-
-If you are interesting in becoming involved in development for Local Exchange, email calvinpriest@yahoo.com.  Our CVS has just been turned on at local-exchange, and we are ready to boogie.
+There is a new optional feature to automatically expire listings for inactive members. This is an attempt to deal with the age-old local currency problem of new members joining and then not keeping their listings up to date or using the system in any way.  It is designed so that if a member doesn't record a trade OR update a listing in a given period of time (default is six months), their listings will be set to expire and they will receive an email to that effect (as will the admin).  This feature can be turned on (and default settings configured) in inc.config.php..
 
 Here's a partial list of other changes:
 - Bug fix: There is a rather major bug (in the view of many) in PHP 4.4.  It has resulted in many PHP applications breaking (including this one because of it's use of PEAR libraries) when servers are upgraded to 4.4.  A workaround has been implemented in Local Exchange.
