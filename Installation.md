@@ -7,7 +7,7 @@ Requirements:
 
 ==== New version 1.01 UK ====
 N.B. - This package (localx-UK-1.01.zip) is for installing a NEW site using version 1.01 from scratch. 
-We suggest you read RELEASENOTES.txt before attempting to install for an overview and understanding of new features and bug fixes introduced since 0.3.2 
+We suggest you read <a href="http://github.com/cdmweb/Local-Exchange-UK/wiki/Release-Notes">RELEASENOTES.txt</a> before attempting to install for an overview and understanding of new features and bug fixes introduced since 0.3.2 
 
 Upgrading from version 0.3.2:
 If you already have a version of Local Exchange 0.3.2 installed, please 
