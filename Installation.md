@@ -26,8 +26,7 @@ Once you have Local Exchange UK version 1.0 installed
 
 Please note that the current upgrade package (localx-UK-upgrade-1.0-to-1.01.zip)is ONLY for upgrading an existing site running version 1.0 to version 1.01 (version is defined as LOCALX_VERSION in includes/inc.global.php).
 
-Chris Macdonald and Rob Follett
-==============================
+<em>Chris Macdonald and Rob Follett</em>
 
 
 To install a new site:
