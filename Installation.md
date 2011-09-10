@@ -1,1 +1,1 @@
-See the README file shipped with the download for up-to-date installation and configuration instructions. 
+See the <a href="http://github.com/cdmweb/Local-Exchange-UK/blob/master/README">README</a> file shipped with the download for up-to-date installation and configuration instructions. 
