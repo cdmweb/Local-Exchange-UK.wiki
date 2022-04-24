@@ -4,4 +4,4 @@ Local Exchange UK is a fork of Calvin Priest's <a href="http://sourceforge.net/p
 <p>
 There is a google map showing installations of all variants of Local Exchange software that we can trace. Several are in languages other than English. Lots in the UK, Holland and Spain! See <a href="http://www.letsf.org.uk/forums/topic/google-map-of-local-exchange-software-installations-and-also-uk-groups/" target="_blank">forum post on letsf.org.uk </a> for updated links.
 
-<p>**Please note that this software is no longer actively developed or supported by us**.
+<p><b>Please note that this software is no longer actively developed or supported by us</b>.
